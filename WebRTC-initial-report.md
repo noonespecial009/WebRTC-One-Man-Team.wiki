@@ -2,9 +2,9 @@ WebRTC is a media stack that allows for real time communication over the interne
 
 WebRTC functions primarily through three APIs:
 
-MediaStream: acquisition of audio and video streams
+MediaStream: Also called getUserMedia (or gUM), MediaStream is used for the acquisition of audio and video streams. Combined with the other APIs, gUM provides functionality. 
 
-RTCPeerConnection: communication of audio and video data
+RTCPeerConnection: Plugging gUM into RTCPeerConnection allows for the communication of audio and video data over a peer to peer connection.
 
 RTCDataChannel: communication of arbitrary application data
 

@@ -1,3 +1,5 @@
+WebRTC is a media stack that allows for real time communication over the internet. Developers can build a single application that will work across different platforms as all of the major web browsers support webRTC. WebRTC abstracts an enormous amount of complexity allowing Users to access some pretty important services with a minimum amount of code. 
+
 WebRTC functions primarily through three APIs:
 
 MediaStream: acquisition of audio and video streams

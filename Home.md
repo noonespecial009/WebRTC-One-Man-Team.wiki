@@ -9,3 +9,8 @@ CSC 461 - Project Proposal
 4.   Deliverables: report, code example implementation, website, weekly schedule
 
 5.   https://github.com/noonespecial009/WebRTC-One-Man-Team/wiki
+
+
+Schedule - Deliverables
+
+1. Monday - June 11th - WebRTC initial report - 

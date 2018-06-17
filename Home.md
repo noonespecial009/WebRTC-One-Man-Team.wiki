@@ -14,4 +14,4 @@ CSC 461 - Project Proposal
 Schedule - Deliverables
 
 1. Monday - June 11th - WebRTC initial report - https://github.com/noonespecial009/WebRTC-One-Man-Team/wiki/WebRTC-initial-report
-2. Monday - June 18th - WebRTC demo first stage - working code init
+2. Monday - June 18th - WebRTC demo first stage - working code init - https://github.com/noonespecial009/WebRTC-One-Man-Team

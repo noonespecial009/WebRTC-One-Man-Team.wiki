@@ -1,6 +1,6 @@
 
 
-WebRTC is a media stack that allows for real time communication over the internet. Developers can build a single application that will work across different platforms as all of the major web browsers support webRTC. WebRTC abstracts an enormous amount of complexity allowing Users to access some pretty important services with a minimum amount of code. 
+WebRTC is a media stack that allows for real time communication over the internet. Developers can build a single application that will work across different platforms as all of the major web browsers support WebRTC. WebRTC abstracts an enormous amount of complexity allowing Users to access some pretty important services with a minimum amount of code. 
 
 WebRTC functions primarily through three APIs:
 
@@ -38,6 +38,7 @@ https://github.com/coturn/coturn "This project evolved from rfc5766-turn-server 
 
 RFC 7874: WebRTC Audio Codec and Processing Requirements, outlines some of WebRTC's audio and codec considerations. WebRTC utilizes both noise reduction and acoustic echo cancellation to improve the quality of audio streams, often transmitted by low quality webcam microphones. https://tools.ietf.org/html/rfc7874 
 
+Peer5 is a video streaming solution that utilizes WebRTC and is being used presently by Dailymotion. This is from their website, https://www.peer5.com/about :"Peer5 operates the world’s largest peer-to-peer (p2p) content delivery network. We believe that the only way to make streaming video as scalable as broadcast television -- able to reach hundreds of millions or billions of simultaneous viewers -- is to employ a p2p architecture that enables streaming capacity to grow proportionally with streaming demand."
 
 ![](https://hpbn.co/assets/diagrams/b8cf759a74914c66cec01d50b18de6e0.svg)
 

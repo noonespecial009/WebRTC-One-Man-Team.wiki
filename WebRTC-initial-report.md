@@ -28,6 +28,10 @@ attachMediaStream(remoteVideo, e.stream);
 **RTCDataChannel:** Provides communication of application data. RTCDataChannel is used with RTCPeerConnection. Developers can choose TCP or UDP, reliable or unreliable, versions. RTCDataChannel features ultra low latency and can even be used for file sharing. An example of this is ShareDrop.io where Users can share files with each other directly without the need for the data to ever touch a central server.
 
 
-WebRTC relies on 'abstract signalling' to exchange 'session description' objects between peers. A server is needed to setup a peer to peer route.
+WebRTC relies on 'abstract signaling' to exchange 'session description' objects between peers. A server is needed to setup a peer to peer route.
+
+For private IP addresses, WebRTC relies on STUN and TURN servers. A STUN server is used to find initial addresses located behind NAT. Occasionally when STUN doesn't work, TURN is used instead which uses server bandwidth to relay data. ICE is the system that uses STUN if it can and TURN otherwise. Google has a public STUN server that people can use ex: stun.I.google.com:19302. They also provide the source code so that organizations can setup their own TURN servers which was originally described in RFC 5766. 
+
+https://github.com/coturn/coturn "This project evolved from rfc5766-turn-server project (https://code.google.com/p/rfc5766-turn-server/). There are many new advanced TURN specs which are going far beyond the original RFC 5766 document. This project takes the code of rfc5766-turn-server as the starter, and adds new advanced features to it."
 
 ![](https://hpbn.co/assets/diagrams/b8cf759a74914c66cec01d50b18de6e0.svg)

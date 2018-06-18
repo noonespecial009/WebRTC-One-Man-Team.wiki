@@ -34,7 +34,7 @@ For private IP addresses, WebRTC relies on STUN and TURN servers. A STUN server 
 
 https://github.com/coturn/coturn "This project evolved from rfc5766-turn-server project (https://code.google.com/p/rfc5766-turn-server/). There are many new advanced TURN specs which are going far beyond the original RFC 5766 document. This project takes the code of rfc5766-turn-server as the starter, and adds new advanced features to it."
 
-RFC 7874: WebRTC Audio Codec and Processing Requirements outlines some of WebRTC's the built in audio features and codec considerations. https://tools.ietf.org/html/rfc7874 
+RFC 7874: WebRTC Audio Codec and Processing Requirements, outlines some of WebRTC's the built in audio features and codec considerations. https://tools.ietf.org/html/rfc7874 
 
 
 ![](https://hpbn.co/assets/diagrams/b8cf759a74914c66cec01d50b18de6e0.svg)

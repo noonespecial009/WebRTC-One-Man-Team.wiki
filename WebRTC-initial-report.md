@@ -1,4 +1,4 @@
-https://webrtc.org/assets/images/webrtc-public-diagram-for-website.png
+
 
 WebRTC is a media stack that allows for real time communication over the internet. Developers can build a single application that will work across different platforms as all of the major web browsers support webRTC. WebRTC abstracts an enormous amount of complexity allowing Users to access some pretty important services with a minimum amount of code. 
 
@@ -40,3 +40,5 @@ RFC 7874: WebRTC Audio Codec and Processing Requirements, outlines some of WebRT
 
 
 ![](https://hpbn.co/assets/diagrams/b8cf759a74914c66cec01d50b18de6e0.svg)
+
+![](https://webrtc.org/assets/images/webrtc-public-diagram-for-website.png)

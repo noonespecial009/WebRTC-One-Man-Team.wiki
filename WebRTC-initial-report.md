@@ -32,7 +32,7 @@ attachMediaStream(remoteVideo, e.stream);
 
 WebRTC relies on 'abstract signaling' to exchange 'session description' objects between peers. A server is needed to setup a peer to peer route.
 
-For private IP addresses, WebRTC relies on STUN and TURN servers. A STUN server is used to find initial addresses located behind NAT. Occasionally when STUN doesn't work, TURN is used instead which uses server bandwidth to relay data. ICE is the system that uses STUN if it can and TURN otherwise. Google has a public STUN server that people can use ex: stun.I.google.com:19302. They also provide the source code so that organizations can setup their own TURN servers which was originally described in RFC 5766. 
+For private IP addresses, WebRTC relies on STUN and TURN servers. A STUN server is used to find initial addresses located behind NAT. Occasionally when STUN doesn't work, TURN is utilized instead which uses server bandwidth to relay data. ICE is the architecture that handles this choice for the User. Google has a public STUN server that people can use ex: stun.I.google.com:19302. They also provide source code so that organizations can setup their own TURN servers, originally described in RFC 5766. 
 
 https://github.com/coturn/coturn "This project evolved from rfc5766-turn-server project (https://code.google.com/p/rfc5766-turn-server/). There are many new advanced TURN specs which are going far beyond the original RFC 5766 document. This project takes the code of rfc5766-turn-server as the starter, and adds new advanced features to it."
 

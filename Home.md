@@ -16,4 +16,4 @@ Schedule - Deliverables
 1. Monday - June 11th - WebRTC initial report - https://github.com/noonespecial009/WebRTC-One-Man-Team/wiki/WebRTC-initial-report
 2. Monday - June 18th - WebRTC demo first stage - working code init - https://github.com/noonespecial009/WebRTC-One-Man-Team
 3. Monday - June 25th - WebRTC working demo finished - https://github.com/noonespecial009/WebRTC-One-Man-Team
-4. Friday - June 29th - WebRTC-One-Man-Team video presentation
+4. Friday - June 29th - WebRTC-One-Man-Team video presentation - https://youtu.be/IJINoq86o84
